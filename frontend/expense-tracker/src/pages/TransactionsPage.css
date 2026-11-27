@@ -1,0 +1,36 @@
+.transactions-page-panel {
+  margin-bottom: 15px;
+}
+
+.transactions-page-panel .transaction-toolbar {
+  margin-top: 20px;
+}
+
+.transactions-page-panel .transaction-list {
+  margin-top: 17px;
+}
+
+.transactions-page-panel .transaction-row {
+  min-height: 59px;
+}
+
+.transactions-page-panel .transaction-name strong,
+.transactions-page-panel .transaction-amount {
+  font-size: 11px;
+}
+
+@media (max-width: 680px) {
+  .transactions-page-panel {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .transactions-page-panel .transaction-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .transactions-page-panel .filter-tabs {
+    align-self: flex-start;
+  }
+}

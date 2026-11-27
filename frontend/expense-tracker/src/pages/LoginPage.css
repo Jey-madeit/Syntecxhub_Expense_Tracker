@@ -1,0 +1,161 @@
+.auth-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 9% 12%, rgba(16, 185, 129, 0.1), transparent 34%),
+    #f6f8fb;
+}
+
+.auth-card {
+  width: min(100%, 430px);
+  padding: 34px;
+  border: 1px solid #e8edf3;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 50px rgba(30, 58, 90, 0.08);
+}
+
+.auth-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  color: #0f294a;
+  font-size: 17px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.auth-brand .brand-mark {
+  width: 31px;
+  height: 31px;
+  font-size: 19px;
+}
+
+.auth-card .eyebrow {
+  margin: 0 0 8px;
+  color: #8391a4;
+  font-size: 9px;
+}
+
+.auth-card h1 {
+  margin: 0;
+  color: #132945;
+  font-size: 26px;
+  letter-spacing: -0.8px;
+}
+
+.auth-intro {
+  margin: 8px 0 21px;
+  color: #8490a1;
+  font-size: 12px;
+}
+
+.auth-error {
+  margin: 0 0 15px;
+  padding: 10px 12px;
+  border: 1px solid #fed7aa;
+  border-radius: 7px;
+  color: #9a3412;
+  background: #fff7ed;
+  font-size: 11px;
+}
+
+.auth-form {
+  display: grid;
+  gap: 14px;
+}
+
+.auth-form label {
+  display: grid;
+  gap: 6px;
+  color: #586981;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.auth-form input {
+  width: 100%;
+  height: 41px;
+  padding: 0 11px;
+  border: 1px solid #e3e9f0;
+  border-radius: 7px;
+  outline: 0;
+  color: #263a57;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+}
+
+.auth-form input:focus {
+  border-color: #8ca5ce;
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.08);
+}
+
+.auth-form label small {
+  color: #909bab;
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.auth-submit {
+  min-height: 42px;
+  margin-top: 3px;
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  background: #1e3a8a;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-submit:hover:not(:disabled) {
+  background: #17336f;
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.auth-switch {
+  margin: 18px 0 0;
+  color: #7d8999;
+  font-size: 10px;
+  text-align: center;
+}
+
+.auth-switch button {
+  margin-left: 5px;
+  padding: 0;
+  border: 0;
+  color: #1e3a8a;
+  background: transparent;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-admin-note {
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #edf0f4;
+  color: #9aa5b3;
+  font-size: 9px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 14px;
+  }
+
+  .auth-card {
+    padding: 25px 21px;
+  }
+}

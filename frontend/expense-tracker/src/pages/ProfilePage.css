@@ -1,0 +1,148 @@
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 22px;
+}
+
+.profile-avatar-large {
+  display: grid;
+  width: 66px;
+  height: 66px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 4px solid #eef5fb;
+  border-radius: 50%;
+  color: #173c6b;
+  background: #bfdbfe;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.profile-hero-copy h2 {
+  margin: 0;
+  color: #172b47;
+  font-size: 18px;
+}
+
+.profile-hero-copy p {
+  margin: 5px 0 9px;
+  color: #7d8999;
+  font-size: 11px;
+}
+
+.profile-account-badge {
+  padding: 5px 8px;
+  border-radius: 5px;
+  color: #0c8b67;
+  background: #e7f8f1;
+  font-size: 9px;
+  font-weight: 650;
+}
+
+.profile-signout {
+  margin-left: auto;
+  padding: 8px 11px;
+  border: 1px solid #e4e9f0;
+  border-radius: 7px;
+  color: #596a81;
+  background: #fff;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.profile-signout:hover {
+  border-color: #bac9dc;
+  background: #fbfcfe;
+}
+
+.profile-details-panel {
+  margin-top: 15px;
+}
+
+.profile-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 24px;
+  margin: 13px 0 0;
+}
+
+.profile-detail {
+  padding: 16px 0;
+  border-top: 1px solid #eef1f5;
+}
+
+.profile-detail dt {
+  margin-bottom: 6px;
+  color: #8490a1;
+  font-size: 10px;
+}
+
+.profile-detail dd {
+  margin: 0;
+  color: #33445d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.profile-security {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+  border-color: #e4f3ec;
+  background: #f5fbf8;
+}
+
+.security-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 9px;
+  color: #0d9870;
+  background: #e1f6ed;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.profile-security h2 {
+  margin: 0;
+  color: #26684f;
+  font-size: 12px;
+}
+
+.profile-security p {
+  margin: 5px 0 0;
+  color: #708b80;
+  font-size: 10px;
+}
+
+.profile-signout:focus-visible {
+  outline: 3px solid rgba(16, 185, 129, 0.5);
+  outline-offset: 2px;
+}
+
+@media (max-width: 680px) {
+  .profile-hero {
+    flex-wrap: wrap;
+    padding: 17px;
+  }
+
+  .profile-avatar-large {
+    width: 55px;
+    height: 55px;
+  }
+
+  .profile-signout {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .profile-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
